@@ -35,8 +35,8 @@ from datetime import datetime, timedelta
 
 SLEEP_SEC   = 1.5          # リクエスト間隔（秒）— 短くしないこと
 OUTPUT_DIR  = "keiba_data" # 出力先フォルダ
-TARGET_YEAR = 2024         # ← 取得したい年
-TARGET_MONTHS = [1, 2, 3]  # ← 取得したい月（例: [4,5,6] なら4〜6月）
+TARGET_YEAR = 2026         # ← 取得したい年
+TARGET_MONTHS = [5]        # ← 取得したい月（例: [4,5,6] なら4〜6月）
 
 # JRA 競馬場コード（race_id の 5〜6 文字目）
 VENUE_CODES = {
