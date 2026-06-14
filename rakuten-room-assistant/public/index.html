@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>楽天ROOM投稿アシスタント</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="header-inner">
+      <h1 class="logo">🌸 楽天ROOM投稿アシスタント</h1>
+      <p class="tagline">人気商品の投稿文・ハッシュタグを自動生成</p>
+    </div>
+  </header>
+
+  <main class="main">
+    <section class="control-section">
+      <button id="fetchBtn" class="btn btn-primary btn-lg">
+        🛒 人気商品を取得
+      </button>
+      <div class="export-buttons" id="exportButtons" style="display:none;">
+        <button id="csvBtn" class="btn btn-outline">📄 CSVで保存</button>
+        <button id="jsonBtn" class="btn btn-outline">📦 JSONで保存</button>
+      </div>
+    </section>
+
+    <div id="statusMessage" class="status-message" style="display:none;"></div>
+
+    <div id="loadingSpinner" class="loading-spinner" style="display:none;">
+      <div class="spinner"></div>
+      <p>楽天ランキングから商品を取得中...<br>少しお待ちください🌸</p>
+    </div>
+
+    <section id="productGrid" class="product-grid"></section>
+  </main>
+
+  <footer class="footer">
+    <p>楽天ROOM投稿アシスタント &copy; 2024 ｜ 最終投稿はご自身でお願いします</p>
+  </footer>
+
+  <div id="toastContainer" class="toast-container"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
